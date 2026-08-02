@@ -1,0 +1,22 @@
+import os
+
+# Create the requirements.txt content
+requirements_content = """# Core OpenAI Integration
+openai>=1.0.0
+
+# OpenTelemetry Infrastructure for Log Exporters
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-exporter-otlp>=1.20.0
+
+# OpenInference Lightweight OpenAI Wrapper
+openinference-instrumentation-openai>=0.1.0
+"""
+
+# Ensure the generated directory exists
+os.makedirs("generated", exist_ok=True)
+
+# Write the file
+with open("generated/requirements.txt", "w", encoding="utf-8") as f:
+    f.write(requirements_content)
+
